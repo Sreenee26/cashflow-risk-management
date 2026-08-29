@@ -1,0 +1,51 @@
+date,category,amount,type,description
+2025-01-02,Revenue,17662.28,inflow,Revenue transaction #0
+2025-01-03,Payroll,7935.94,outflow,Revenue transaction #1
+2025-01-03,Revenue,34786.24,inflow,Revenue transaction #2
+2025-01-03,Revenue,30066.45,inflow,Revenue transaction #3
+2025-01-03,Marketing,8055.08,outflow,Revenue transaction #4
+2025-01-03,Interest Income,348.94,inflow,Revenue transaction #5
+2025-01-04,Consulting,7283.03,outflow,Revenue transaction #6
+2025-01-05,COGS,16466.39,outflow,Revenue transaction #7
+2025-01-06,COGS,22151.86826892496,outflow,Revenue transaction #8
+2025-01-07,Payroll,5227.12,outflow,Revenue transaction #9
+2025-01-07,Revenue,9052.15,inflow,Revenue transaction #10
+2025-01-09,Revenue,37506.17,inflow,Revenue transaction #11
+2025-01-11,Payroll,9618.77,outflow,Revenue transaction #12
+2025-01-12,Revenue,12257.23,inflow,Revenue transaction #13
+2025-01-13,Marketing,5509.4,outflow,Revenue transaction #14
+2025-01-13,Payroll,6523.12,outflow,Revenue transaction #15
+2025-01-14,Supplier Payment,10748.49,outflow,Revenue transaction #16
+2025-01-14,Tax,14492.38,outflow,Revenue transaction #17
+2025-01-14,COGS,8239.4,outflow,Revenue transaction #18
+2025-01-14,Supplier Payment,5221.17,outflow,Revenue transaction #19
+2025-01-14,Supplier Payment,9823.96,outflow,Revenue transaction #20
+2025-01-16,COGS,7874.44,outflow,Revenue transaction #21
+2025-01-16,COGS,2665.35,outflow,Revenue transaction #22
+2025-01-16,Marketing,2062.05,outflow,Revenue transaction #23
+2025-01-17,Revenue,48285.39,inflow,Revenue transaction #24
+2025-01-17,Revenue,45886.13,inflow,Revenue transaction #25
+2025-01-19,Revenue,36486.82,inflow,Revenue transaction #26
+2025-01-20,Supplier Payment,4722.18,outflow,Revenue transaction #27
+2025-01-20,Marketing,9722.59,outflow,Revenue transaction #28
+2025-01-21,Tax,23805.03,outflow,Revenue transaction #29
+2025-01-21,Supplier Payment,11036.46,outflow,Revenue transaction #30
+2025-01-22,Payroll,9493.62,outflow,Revenue transaction #31
+2025-01-22,Rent,4361.21,outflow,Revenue transaction #32
+2025-01-23,Revenue,9337.59,inflow,Revenue transaction #33
+2025-01-23,Revenue,45617.11,inflow,Revenue transaction #34
+2025-01-23,Marketing,5101.99,outflow,Revenue transaction #35
+2025-01-24,Payroll,7023.63,outflow,Revenue transaction #36
+2025-01-24,Rent,4529.78,outflow,Revenue transaction #37
+2025-01-24,Dividends,3106.49,inflow,Revenue transaction #38
+2025-01-24,Marketing,2590.96,outflow,Revenue transaction #39
+2025-01-25,Rent,7283.07,outflow,Revenue transaction #40
+2025-01-25,Rent,6792.6,outflow,Revenue transaction #41
+2025-01-26,COGS,14669.8,outflow,Revenue transaction #42
+2025-01-26,Revenue,24444.19,inflow,Revenue transaction #43
+2025-01-26,Payroll,11273.09,outflow,Revenue transaction #44
+2025-01-27,Revenue,31284.41,inflow,Revenue transaction #45
+2025-01-27,Payroll,11498.47,outflow,Revenue transaction #46
+2025-01-28,Equipment,3942.22,outflow,Revenue transaction #47
+2025-01-30,Revenue,23711.33,inflow,Revenue transaction #48
+2025-01-30,Revenue,6872.64,inflow,Revenue transaction #49

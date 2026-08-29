@@ -1,0 +1,382 @@
+/* ── Reset & Base ──────────────────────────────────────────────── */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+/* ── App Layout ─────────────────────────────────────────────────── */
+
+.app { min-height: 100vh; }
+
+.app-header {
+  background: #1e293b;
+  color: #fff;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.app-header h1 { font-size: 1.25rem; font-weight: 600; }
+
+.app-header nav { display: flex; gap: 0.5rem; }
+
+.app-header nav button {
+  background: #334155;
+  color: #cbd5e1;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: all 0.15s;
+}
+
+.app-header nav button.active { background: #3b82f6; color: #fff; }
+.app-header nav button:disabled { opacity: 0.4; cursor: not-allowed; }
+
+main { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+
+/* ── Cards ──────────────────────────────────────────────────────── */
+
+.card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+.center-card { text-align: center; padding: 3rem; }
+.center-card button { margin-top: 1rem; }
+
+/* ── Tabs ───────────────────────────────────────────────────────── */
+
+.tabs {
+  display: flex;
+  gap: 0.25rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 0;
+}
+
+.tabs button {
+  background: none;
+  border: none;
+  padding: 0.75rem 1.25rem;
+  font-size: 0.875rem;
+  color: #64748b;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  transition: all 0.15s;
+}
+
+.tabs button.active { color: #3b82f6; border-bottom-color: #3b82f6; font-weight: 600; }
+.tabs button:hover { color: #1e293b; }
+
+.tab-content { min-height: 300px; }
+
+/* ── Buttons ────────────────────────────────────────────────────── */
+
+button {
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+button:hover { background: #2563eb; }
+button:disabled { background: #94a3b8; cursor: not-allowed; }
+
+.btn-primary { padding: 0.8rem 2rem; font-size: 1rem; }
+
+/* ── Forms ──────────────────────────────────────────────────────── */
+
+label { display: block; font-size: 0.8rem; font-weight: 600; color: #64748b; margin: 0.75rem 0 0.25rem; }
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="file"] {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  transition: border-color 0.15s;
+}
+
+input:focus { outline: none; border-color: #3b82f6; box-shadow: 0 0 0 3px rgba(59,130,246,0.1); }
+
+.date-range { display: flex; gap: 0.5rem; align-items: center; }
+.date-range input { flex: 1; }
+.date-range span { color: #64748b; font-size: 0.875rem; }
+
+/* ── KPI Row ────────────────────────────────────────────────────── */
+
+.kpi-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.kpi-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1.25rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+.kpi-label { display: block; font-size: 0.75rem; color: #64748b; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.25rem; }
+.kpi-value { font-size: 1.5rem; font-weight: 700; }
+
+/* ── Stats ──────────────────────────────────────────────────────── */
+
+.stat-row { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.stat { text-align: center; }
+.stat-label { display: block; font-size: 0.75rem; color: #64748b; text-transform: uppercase; }
+.stat-value { font-size: 1.1rem; font-weight: 600; }
+
+.forecast-stats, .anomaly-stats { display: flex; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+
+/* ── Data Table ─────────────────────────────────────────────────── */
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.85rem;
+}
+
+.data-table th {
+  background: #f1f5f9;
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  font-weight: 600;
+  color: #475569;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.data-table td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.data-table tr:hover { background: #f8fafc; }
+
+/* ── Severity Colors ────────────────────────────────────────────── */
+
+.severity-high, .risk-high { color: #ef4444; }
+.severity-medium, .risk-medium { color: #f59e0b; }
+.severity-low, .risk-low { color: #22c55e; }
+
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin: 0 0.25rem;
+}
+
+.badge.severity-high, .badge.risk-high { background: #fef2f2; color: #ef4444; }
+.badge.severity-medium, .badge.risk-medium { background: #fffbeb; color: #f59e0b; }
+.badge.severity-low, .badge.risk-low { background: #f0fdf4; color: #22c55e; }
+
+.row-high { border-left: 3px solid #ef4444; }
+.row-medium { border-left: 3px solid #f59e0b; }
+.row-low { border-left: 3px solid #22c55e; }
+
+.positive { color: #22c55e; }
+.negative { color: #ef4444; }
+
+/* ── Risk Gauge ─────────────────────────────────────────────────── */
+
+.risk-gauge { text-align: center; }
+
+.gauge-container { max-width: 250px; margin: 0 auto; }
+
+.gauge-score { font-size: 2rem; font-weight: 800; }
+.gauge-label { font-size: 0.75rem; fill: #64748b; }
+
+.component-scores { margin-top: 1rem; text-align: left; }
+
+.comp-score {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+}
+
+.comp-label { width: 80px; font-size: 0.8rem; color: #64748b; }
+.comp-bar { flex: 1; height: 8px; background: #e5e7eb; border-radius: 4px; overflow: hidden; }
+.comp-fill { height: 100%; border-radius: 4px; transition: width 0.5s; }
+.comp-val { width: 30px; font-size: 0.8rem; font-weight: 600; text-align: right; }
+
+/* ── Overview Grid ──────────────────────────────────────────────── */
+
+.overview-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.overview-risks h3 { margin-bottom: 0.75rem; }
+
+.risk-item {
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  border-radius: 6px;
+  background: #f8fafc;
+  border-left: 3px solid #e2e8f0;
+}
+
+.risk-item.severity-high { border-left-color: #ef4444; }
+.risk-item.severity-medium { border-left-color: #f59e0b; }
+.risk-item.severity-low { border-left-color: #22c55e; }
+
+.risk-source {
+  display: inline-block;
+  background: #e2e8f0;
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  margin-right: 0.5rem;
+  text-transform: uppercase;
+}
+
+/* ── Forecast Chart ─────────────────────────────────────────────── */
+
+.forecast-chart { }
+.forecast-chart h3 { margin-bottom: 1rem; }
+
+.shortfall-warnings { margin-top: 1rem; padding: 1rem; background: #fef2f2; border-radius: 8px; }
+.shortfall-warnings h4 { margin-bottom: 0.5rem; }
+.shortfall { padding: 0.25rem 0; }
+
+/* ── Scenario Insights ──────────────────────────────────────────── */
+
+.scenario-insights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.insight-card {
+  padding: 1rem;
+  border-radius: 8px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.insight-card.risk-high { border-color: #ef4444; background: #fef2f2; }
+.insight-card.risk-medium { border-color: #f59e0b; background: #fffbeb; }
+.insight-card.risk-low { border-color: #22c55e; background: #f0fdf4; }
+
+.insight-card p { font-size: 0.85rem; margin-top: 0.25rem; }
+
+/* ── Report ─────────────────────────────────────────────────────── */
+
+.report-content { text-align: left; }
+
+.report-content h1 { font-size: 1.5rem; margin: 1rem 0 0.5rem; }
+.report-content h2 { font-size: 1.2rem; margin: 1.5rem 0 0.5rem; color: #3b82f6; }
+.report-content h3 { font-size: 1rem; margin: 1rem 0 0.25rem; }
+.report-content hr { border: none; border-top: 1px solid #e2e8f0; margin: 1.5rem 0; }
+.report-content p { margin: 0.5rem 0; }
+.report-content li { margin: 0.25rem 0 0.25rem 1.5rem; }
+
+.finding {
+  padding: 0.5rem;
+  margin: 0.25rem 0;
+  background: #f8fafc;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.finding-source {
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #64748b;
+  margin-right: 0.5rem;
+}
+
+/* ── Data Source ────────────────────────────────────────────────── */
+
+.data-source h2 { margin-bottom: 0.25rem; }
+.subtitle { color: #64748b; margin-bottom: 1.5rem; }
+
+.dataset-list { margin-top: 1rem; }
+
+.dataset-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+
+.dataset-item .meta { color: #64748b; font-size: 0.8rem; margin-left: 0.5rem; }
+
+/* ── Error & No Data ────────────────────────────────────────────── */
+
+.error-banner {
+  background: #fef2f2;
+  color: #ef4444;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.no-data { color: #94a3b8; font-style: italic; padding: 2rem 0; text-align: center; }
+
+/* ── Spinner ────────────────────────────────────────────────────── */
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #e2e8f0;
+  border-top-color: #3b82f6;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto 1rem;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ── Recommendations ────────────────────────────────────────────── */
+
+.recommendations { margin-top: 1.5rem; text-align: left; }
+.recommendations h4 { margin-bottom: 0.5rem; }
+.recommendations ul { padding-left: 1.5rem; }
+.recommendations li { margin-bottom: 0.35rem; font-size: 0.875rem; }
+
+/* ── Responsive ─────────────────────────────────────────────────── */
+
+@media (max-width: 768px) {
+  .overview-grid { grid-template-columns: 1fr; }
+  main { padding: 1rem; }
+  .app-header { padding: 1rem; }
+}

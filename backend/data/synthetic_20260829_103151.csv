@@ -1,0 +1,201 @@
+date,category,amount,type,description
+2025-01-02,Software,4005.48,outflow,Marketing transaction #0
+2025-01-05,Marketing,2210.97,outflow,Marketing transaction #1
+2025-01-06,COGS,11185.29,outflow,Marketing transaction #2
+2025-01-07,Consulting,8684.9,outflow,Marketing transaction #3
+2025-01-07,Supplier Payment,13006.01,outflow,Marketing transaction #4
+2025-01-08,Tax,14958.38,outflow,Marketing transaction #5
+2025-01-11,Payroll,8850.89,outflow,Marketing transaction #6
+2025-01-12,COGS,13151.7,outflow,Marketing transaction #7
+2025-01-13,Revenue,16990.85,inflow,Marketing transaction #8
+2025-01-14,Software,1128.96,outflow,Marketing transaction #9
+2025-01-15,Payroll,9778.77,outflow,Marketing transaction #10
+2025-01-16,Revenue,23760.02,inflow,Marketing transaction #11
+2025-01-16,COGS,5418.83,outflow,Marketing transaction #12
+2025-01-17,Utilities,1418.78,outflow,Marketing transaction #13
+2025-01-17,Revenue,21487.66,inflow,Marketing transaction #14
+2025-01-17,Equipment,9532.4,outflow,Marketing transaction #15
+2025-01-17,Dividends,2207.59,inflow,Marketing transaction #16
+2025-01-17,Tax,21200.81,outflow,Marketing transaction #17
+2025-01-18,Payroll,7968.76,outflow,Marketing transaction #18
+2025-01-20,Marketing,9539.72,outflow,Marketing transaction #19
+2025-01-21,Utilities,2790.87,outflow,Marketing transaction #20
+2025-01-22,Marketing,5328.19,outflow,Marketing transaction #21
+2025-01-23,Revenue,19776.25,inflow,Marketing transaction #22
+2025-01-24,Payroll,10354.35,outflow,Marketing transaction #23
+2025-01-24,Revenue,43185.22,inflow,Marketing transaction #24
+2025-01-26,Payroll,11525.87,outflow,Marketing transaction #25
+2025-01-26,COGS,16283.44,outflow,Marketing transaction #26
+2025-01-28,Revenue,28972.5,inflow,Marketing transaction #27
+2025-01-28,Revenue,33481.29,inflow,Marketing transaction #28
+2025-01-29,Utilities,1220.39,outflow,Marketing transaction #29
+2025-01-30,Revenue,38070.19,inflow,Marketing transaction #30
+2025-01-30,Software,1410.82,outflow,Marketing transaction #31
+2025-01-30,Utilities,2237.0,outflow,Marketing transaction #32
+2025-01-31,COGS,17353.66,outflow,Marketing transaction #33
+2025-02-02,Utilities,830.26,outflow,Marketing transaction #34
+2025-02-04,Revenue,32647.09,inflow,Marketing transaction #35
+2025-02-05,Insurance,1380.38,outflow,Marketing transaction #36
+2025-02-05,Payroll,12257.16,outflow,Marketing transaction #37
+2025-02-06,Supplier Payment,2182.91,outflow,Marketing transaction #38
+2025-02-08,Revenue,47117.29,inflow,Marketing transaction #39
+2025-02-10,Payroll,6374.08,outflow,Marketing transaction #40
+2025-02-10,Payroll,14588.8,outflow,Marketing transaction #41
+2025-02-12,Insurance,4203.54,outflow,Marketing transaction #42
+2025-02-12,Utilities,1984.21,outflow,Marketing transaction #43
+2025-02-13,Payroll,12826.24,outflow,Marketing transaction #44
+2025-02-14,COGS,16107.18,outflow,Marketing transaction #45
+2025-02-19,COGS,18974.51,outflow,Marketing transaction #46
+2025-02-19,Rent,4266.92,outflow,Marketing transaction #47
+2025-02-19,Payroll,10900.76,outflow,Marketing transaction #48
+2025-02-20,Revenue,9277.21,inflow,Marketing transaction #49
+2025-02-21,Supplier Payment,9626.32,outflow,Marketing transaction #50
+2025-02-22,Software,1270.81,outflow,Marketing transaction #51
+2025-02-24,Revenue,30422.78,inflow,Marketing transaction #52
+2025-02-24,Rent,5862.15,outflow,Marketing transaction #53
+2025-02-26,Revenue,25969.33,inflow,Marketing transaction #54
+2025-02-27,Marketing,5703.69,outflow,Marketing transaction #55
+2025-02-28,COGS,15514.54,outflow,Marketing transaction #56
+2025-03-01,Marketing,8193.2,outflow,Marketing transaction #57
+2025-03-02,Tax,15780.29,outflow,Marketing transaction #58
+2025-03-03,Dividends,3198.17,inflow,Marketing transaction #59
+2025-03-03,Revenue,46905.63,inflow,Marketing transaction #60
+2025-03-04,Software,1038.8,outflow,Marketing transaction #61
+2025-03-05,Revenue,10269.66,inflow,Marketing transaction #62
+2025-03-07,Revenue,8946.91,inflow,Marketing transaction #63
+2025-03-07,Rent,6289.32,outflow,Marketing transaction #64
+2025-03-07,COGS,8953.56,outflow,Marketing transaction #65
+2025-03-08,Supplier Payment,11840.5,outflow,Marketing transaction #66
+2025-03-08,Supplier Payment,10397.24,outflow,Marketing transaction #67
+2025-03-10,COGS,7339.12,outflow,Marketing transaction #68
+2025-03-11,Insurance,4593.47,outflow,Marketing transaction #69
+2025-03-14,COGS,15488.11,outflow,Marketing transaction #70
+2025-03-15,Payroll,7705.35,outflow,Marketing transaction #71
+2025-03-15,COGS,7919.65,outflow,Marketing transaction #72
+2025-03-15,Insurance,2257.76,outflow,Marketing transaction #73
+2025-03-15,Revenue,12092.52,inflow,Marketing transaction #74
+2025-03-17,Revenue,11650.25,inflow,Marketing transaction #75
+2025-03-19,Payroll,14361.27,outflow,Marketing transaction #76
+2025-03-20,Travel,2470.57,outflow,Marketing transaction #77
+2025-03-20,Software,2224.94,outflow,Marketing transaction #78
+2025-03-20,Interest Income,378.36,inflow,Marketing transaction #79
+2025-03-20,Software,2988.47,outflow,Marketing transaction #80
+2025-03-20,Software,4712.63,outflow,Marketing transaction #81
+2025-03-21,Payroll,12803.01,outflow,Marketing transaction #82
+2025-03-21,COGS,10108.02,outflow,Marketing transaction #83
+2025-03-22,Supplier Payment,6269.03,outflow,Marketing transaction #84
+2025-03-22,Marketing,9879.68,outflow,Marketing transaction #85
+2025-03-23,COGS,14637.44,outflow,Marketing transaction #86
+2025-03-23,Revenue,47803.76,inflow,Marketing transaction #87
+2025-03-24,Interest Income,103.32,inflow,Marketing transaction #88
+2025-03-25,COGS,17160.14,outflow,Marketing transaction #89
+2025-03-25,Insurance,3548.3,outflow,Marketing transaction #90
+2025-03-26,Revenue,10486.48,inflow,Marketing transaction #91
+2025-03-26,Revenue,31471.61,inflow,Marketing transaction #92
+2025-03-26,Supplier Payment,10605.35,outflow,Marketing transaction #93
+2025-03-26,Revenue,5553.62,inflow,Marketing transaction #94
+2025-03-27,Revenue,25444.31,inflow,Marketing transaction #95
+2025-03-31,Utilities,2563.5,outflow,Marketing transaction #96
+2025-03-31,Equipment,8793.26,outflow,Marketing transaction #97
+2025-03-31,Revenue,25634.66,inflow,Marketing transaction #98
+2025-04-01,COGS,9403.97,outflow,Marketing transaction #99
+2025-04-01,Supplier Payment,5226.98,outflow,Marketing transaction #100
+2025-04-01,Consulting,13939.74,outflow,Marketing transaction #101
+2025-04-02,Payroll,12812.94,outflow,Marketing transaction #102
+2025-04-03,Revenue,9976.48,inflow,Marketing transaction #103
+2025-04-05,Revenue,49866.56,inflow,Marketing transaction #104
+2025-04-09,Revenue,44564.0,inflow,Marketing transaction #105
+2025-04-09,Revenue,17775.88,inflow,Marketing transaction #106
+2025-04-10,Marketing,8532.07,outflow,Marketing transaction #107
+2025-04-10,Revenue,9788.88,inflow,Marketing transaction #108
+2025-04-11,Payroll,14991.05,outflow,Marketing transaction #109
+2025-04-11,Marketing,6991.16,outflow,Marketing transaction #110
+2025-04-11,Utilities,2125.31,outflow,Marketing transaction #111
+2025-04-12,Revenue,9069.83,inflow,Marketing transaction #112
+2025-04-12,Supplier Payment,13558.47,outflow,Marketing transaction #113
+2025-04-12,Tax,2811.99,outflow,Marketing transaction #114
+2025-04-13,Interest Income,158.37,inflow,Marketing transaction #115
+2025-04-14,Revenue,11435.98,inflow,Marketing transaction #116
+2025-04-19,Revenue,39954.56,inflow,Marketing transaction #117
+2025-04-20,Software,1391.92,outflow,Marketing transaction #118
+2025-04-24,COGS,18302.13,outflow,Marketing transaction #119
+2025-04-24,COGS,13469.11,outflow,Marketing transaction #120
+2025-04-24,Payroll,5361.63,outflow,Marketing transaction #121
+2025-04-25,Marketing,1048.87,outflow,Marketing transaction #122
+2025-04-25,Insurance,1206.63,outflow,Marketing transaction #123
+2025-04-26,COGS,12512.58,outflow,Marketing transaction #124
+2025-04-28,Software,4106.67,outflow,Marketing transaction #125
+2025-04-28,Revenue,15734.88,inflow,Marketing transaction #126
+2025-04-30,Rent,7247.04,outflow,Marketing transaction #127
+2025-04-30,Marketing,1515.09,outflow,Marketing transaction #128
+2025-04-30,Revenue,41043.37,inflow,Marketing transaction #129
+2025-05-01,Revenue,46750.79,inflow,Marketing transaction #130
+2025-05-01,Payroll,12721.08,outflow,Marketing transaction #131
+2025-05-03,Consulting,11075.57,outflow,Marketing transaction #132
+2025-05-03,Utilities,2594.95,outflow,Marketing transaction #133
+2025-05-03,Insurance,1160.61,outflow,Marketing transaction #134
+2025-05-04,Supplier Payment,3824.95,outflow,Marketing transaction #135
+2025-05-04,Payroll,6249.24,outflow,Marketing transaction #136
+2025-05-06,Supplier Payment,8063.43,outflow,Marketing transaction #137
+2025-05-06,Revenue,38533.47,inflow,Marketing transaction #138
+2025-05-06,Revenue,33350.53,inflow,Marketing transaction #139
+2025-05-07,Supplier Payment,12915.84,outflow,Marketing transaction #140
+2025-05-07,Supplier Payment,3172.98,outflow,Marketing transaction #141
+2025-05-07,Revenue,38057.95,inflow,Marketing transaction #142
+2025-05-10,Rent,3965.21,outflow,Marketing transaction #143
+2025-05-10,Utilities,1176.9,outflow,Marketing transaction #144
+2025-05-11,Equipment,18327.81,outflow,Marketing transaction #145
+2025-05-13,Utilities,2950.51,outflow,Marketing transaction #146
+2025-05-14,Payroll,72533.0309332806,outflow,Marketing transaction #147
+2025-05-15,COGS,2035.51,outflow,Marketing transaction #148
+2025-05-17,Payroll,11163.09,outflow,Marketing transaction #149
+2025-05-17,Marketing,1381.15,outflow,Marketing transaction #150
+2025-05-18,Equipment,22335.35,outflow,Marketing transaction #151
+2025-05-18,Payroll,12095.78,outflow,Marketing transaction #152
+2025-05-19,Revenue,12790.75,inflow,Marketing transaction #153
+2025-05-19,Revenue,9127.45,inflow,Marketing transaction #154
+2025-05-20,Interest Income,132.59,inflow,Marketing transaction #155
+2025-05-21,Supplier Payment,14720.38,outflow,Marketing transaction #156
+2025-05-21,Revenue,25635.23,inflow,Marketing transaction #157
+2025-05-21,Revenue,40283.64,inflow,Marketing transaction #158
+2025-05-21,Utilities,2091.02,outflow,Marketing transaction #159
+2025-05-22,Revenue,290588.71488706337,inflow,Marketing transaction #160
+2025-05-22,Supplier Payment,3031.82,outflow,Marketing transaction #161
+2025-05-22,COGS,18974.46,outflow,Marketing transaction #162
+2025-05-24,Revenue,18560.42,inflow,Marketing transaction #163
+2025-05-24,Software,3101.08,outflow,Marketing transaction #164
+2025-05-24,Revenue,36489.92,inflow,Marketing transaction #165
+2025-05-25,COGS,13335.43,outflow,Marketing transaction #166
+2025-05-25,Revenue,47326.75,inflow,Marketing transaction #167
+2025-05-27,Revenue,11679.75,inflow,Marketing transaction #168
+2025-05-28,Revenue,27875.87,inflow,Marketing transaction #169
+2025-05-29,Revenue,23181.55,inflow,Marketing transaction #170
+2025-05-29,Revenue,26337.59,inflow,Marketing transaction #171
+2025-05-30,Revenue,10364.79,inflow,Marketing transaction #172
+2025-05-30,Utilities,835.24,outflow,Marketing transaction #173
+2025-05-30,Marketing,3502.68,outflow,Marketing transaction #174
+2025-06-01,COGS,6789.39,outflow,Marketing transaction #175
+2025-06-01,COGS,9130.16,outflow,Marketing transaction #176
+2025-06-03,Payroll,11109.88,outflow,Marketing transaction #177
+2025-06-03,Equipment,16596.47,outflow,Marketing transaction #178
+2025-06-04,Equipment,11471.65,outflow,Marketing transaction #179
+2025-06-04,Revenue,23395.24,inflow,Marketing transaction #180
+2025-06-04,Revenue,14793.28,inflow,Marketing transaction #181
+2025-06-09,Revenue,31473.78,inflow,Marketing transaction #182
+2025-06-10,Revenue,19266.84,inflow,Marketing transaction #183
+2025-06-11,Utilities,590.15,outflow,Marketing transaction #184
+2025-06-12,Payroll,9184.0,outflow,Marketing transaction #185
+2025-06-12,Revenue,26335.97,inflow,Marketing transaction #186
+2025-06-15,COGS,5286.26,outflow,Marketing transaction #187
+2025-06-16,Rent,5862.29,outflow,Marketing transaction #188
+2025-06-16,Revenue,30459.74,inflow,Marketing transaction #189
+2025-06-18,Supplier Payment,10828.03,outflow,Marketing transaction #190
+2025-06-19,Revenue,34157.68,inflow,Marketing transaction #191
+2025-06-22,Software,3435.95,outflow,Marketing transaction #192
+2025-06-23,Revenue,19229.64,inflow,Marketing transaction #193
+2025-06-24,Supplier Payment,12024.05,outflow,Marketing transaction #194
+2025-06-24,Software,2971.15,outflow,Marketing transaction #195
+2025-06-25,Consulting,7608.44,outflow,Marketing transaction #196
+2025-06-26,Supplier Payment,9764.17,outflow,Marketing transaction #197
+2025-06-28,Supplier Payment,6049.2,outflow,Marketing transaction #198
+2025-06-29,Marketing,5614.65,outflow,Marketing transaction #199
